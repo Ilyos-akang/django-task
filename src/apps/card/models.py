@@ -11,7 +11,7 @@ class Card(models.Model):
         ("in_active", "In Active"),
         ("expired", "Expired"),
     ))
-    expired  = models.DateField()
+    # expired  = models.DateField()
 
     def __str__(self):
         return f"{self.card_number}, {self.phone}"
